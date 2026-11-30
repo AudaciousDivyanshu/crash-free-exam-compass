@@ -14,6 +14,7 @@ Crash-Free Day Planner: User inputs Subject, Days Left, and Hours Available toda
 
 Focus & Calm Timer: A simple 25-min study timer and a 5-min break timer with a quick "60-second breathing reset" button.
 
+
 Daily Survival Checklist: 4 checkable habits (6+ hrs sleep, 15-min walk, no new topics 2 hrs before exam, hydrate).
 
 Minimal Footer: "INT335 Design Thinking — Team 13 (Project P13) | Team: Divyanshu Sisodiya, Raj Dhar Dwivedi, Astha Kumari, Kadimisetti Navadeep Sai | Mentor: Amandeep Kaur | Lovely Professional University."
