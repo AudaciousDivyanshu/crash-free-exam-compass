@@ -6,7 +6,7 @@ Include these 4 sections:
 
 Hero: Title, a short 1-sentence mission about helping students get through exam week without burnout or all-nighters, and a "Try the Planner" button.
 
-Student Research Insights: 4 clean metric cards with placeholder stats we can edit later (e.g., "72% get under 5 hrs sleep", "4.2/5 avg stress level", "Top struggle: Time Management", "65% start studying 2–3 days before").
+Student Research Insights: 4 clean metric cards with placeholder stats we can edit later (e.g., "72% get under 5 hrs sleep", "4.2/5 avg stress level", "Top struggle: Time Management", "65% start studying 2–3 days before"). 
 
 Interactive Exam Week Toolkit (Tabbed or 2-column):
 
