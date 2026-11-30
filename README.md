@@ -1,41 +1,54 @@
-# Crash Free Exam Compass
+# 🌿 Exam Week Without the Crash
 
-Build a clean, minimal, single-page website for a college Design Thinking project titled "Exam Week Without the Crash" (INT335, Lovely Professional University). Use a calm, flat, modern design with an off-white background, soft slate text, and a gentle sage green or muted blue accent—no 3D graphics, no heavy animations, and no login required.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://crash-free-exam-compass.vercel.app)
+[![Course](https://img.shields.io/badge/INT335-Design%20Thinking-2E7D32?style=for-the-badge)](#academic-details)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 
-Include these 4 sections:
+A calm, minimal, single-page web toolkit designed to help university students navigate exam week without burnout, all-nighters, or last-minute panic. Built as a student-led Design Thinking prototype at **Lovely Professional University (LPU)**.
 
-Hero: Title, a short 1-sentence mission about helping students get through exam week without burnout or all-nighters, and a "Try the Planner" button.
- 
-Student Research Insights: 4 clean metric cards with placeholder stats we can edit later (e.g., "72% get under 5 hrs sleep", "4.2/5 avg stress level", "Top struggle: Time Management", "65% start studying 2–3 days before"). 
+🔗 **Live Website:** [crash-free-exam-compass.vercel.app](https://crash-free-exam-compass.vercel.app)
 
-Interactive Exam Week Toolkit (Tabbed or 2-column):
- 
-Crash-Free Day Planner: User inputs Subject, Days Left, and Hours Available today, and it outputs a simple time-blocked schedule that automatically includes breaks and a sleep cutoff.
+---
 
-Focus & Calm Timer: A simple 25-min study timer and a 5-min break timer with a quick "60-second breathing reset" button.
+## 🎯 The Problem
 
+During exam week, university students frequently experience high stress, poor time management, sleep deprivation, and difficulty concentrating—directly impacting both wellbeing and academic performance. **Exam Week Without the Crash** translates student survey insights into a lightweight, distraction-free daily companion with no login required.
 
-Daily Survival Checklist: 4 checkable habits (6+ hrs sleep, 15-min walk, no new topics 2 hrs before exam, hydrate).
+---
 
-Minimal Footer: "INT335 Design Thinking — Team 13 (Project P13) | Team: Divyanshu Sisodiya, Raj Dhar Dwivedi, Astha Kumari, Kadimisetti Navadeep Sai | Mentor: Amandeep Kaur | Lovely Professional University."
+## ✨ Key Features
 
-This project was built with [Lovable](https://lovable.dev).
+- **📊 Student Research Insights** — Clean metric cards highlighting key patterns from our campus survey (sleep hours, stress levels, preparation timing, and primary exam-week struggles).
+- **🗓️ Crash-Free Day Planner** — Enter a subject, days left, and available hours to generate a structured schedule of 50-minute focus blocks, 10-minute breaks, and an automatic **10:30 PM wind-down cutoff** to protect sleep.
+- **⏱️ Focus & Calm Timer** — A minimal 25-minute study / 5-minute break timer paired with a built-in **60-second breathing reset** for high-stress moments.
+- **✅ Daily Survival Checklist** — Interactive habit tracker covering four daily non-negotiables: 6+ hours of sleep, a 15-minute walk, no new topics 2 hours before an exam, and regular hydration.
 
-## Build with Lovable
+---
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9652aa45-51e7-458b-8eb2-afa2253a16ab).
+## 🛠️ Tech Stack
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+| Category | Technology |
+| :--- | :--- |
+| **Framework** | TanStack Start + React |
+| **Language** | TypeScript |
+| **Styling** | CSS / Tailwind CSS |
+| **Package Manager** | Bun / npm |
+| **Deployment** | Vercel |
 
-## Development
+---
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## 🚀 Run Locally
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+# 1. Clone the repository
+git clone [https://github.com/AudaciousDivyanshu/crash-free-exam-compass.git](https://github.com/AudaciousDivyanshu/crash-free-exam-compass.git)
+
+# 2. Navigate into the project directory
+cd crash-free-exam-compass
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
 npm run dev
-```
