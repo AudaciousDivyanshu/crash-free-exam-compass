@@ -9,7 +9,7 @@ Hero: Title, a short 1-sentence mission about helping students get through exam 
 Student Research Insights: 4 clean metric cards with placeholder stats we can edit later (e.g., "72% get under 5 hrs sleep", "4.2/5 avg stress level", "Top struggle: Time Management", "65% start studying 2–3 days before"). 
 
 Interactive Exam Week Toolkit (Tabbed or 2-column):
-
+ 
 Crash-Free Day Planner: User inputs Subject, Days Left, and Hours Available today, and it outputs a simple time-blocked schedule that automatically includes breaks and a sleep cutoff.
 
 Focus & Calm Timer: A simple 25-min study timer and a 5-min break timer with a quick "60-second breathing reset" button.
